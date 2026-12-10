@@ -1,78 +1,25 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10243a">
-  <meta name="description" content="Aprende Sin Ver: escuela accesible de autonomía e independencia para personas ciegas y con baja visión.">
-  <title>Aprende Sin Ver | Escuela de autonomía</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10243a">
+<meta name="description" content="Aprende Sin Ver: escuela accesible de autonomía e independencia.">
+<title>Aprende Sin Ver</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="auth-config.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Saltar al contenido principal</a>
-  <header class="site-header">
-    <div class="brand" aria-label="Aprende Sin Ver, inicio">
-      <div class="brand-mark" aria-hidden="true">✦</div>
-      <div><strong>Aprende Sin Ver</strong><span>Escuela de autonomía</span></div>
-    </div>
-    <div class="header-actions">
-      <button id="readPage" class="button button-light" type="button">▶ Escuchar página</button>
-      <button id="stopSpeech" class="button button-outline" type="button">■ Detener voz</button>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" aria-labelledby="welcome-title">
-      <p class="eyebrow">APRENDER · PRACTICAR · GANAR INDEPENDENCIA</p>
-      <h1 id="welcome-title">Tu independencia también se aprende.</h1>
-      <p class="hero-copy">Clases claras, paso a paso y accesibles para personas ciegas, con baja visión y quienes están aprendiendo a vivir con una nueva pérdida de visión.</p>
-      <div class="hero-actions">
-        <a class="button button-primary" href="#learning">Explorar las clases</a>
-        <a class="button button-ghost" href="#new-vision">Estoy perdiendo o perdí la vista</a>
-      </div>
-      <div class="hero-note"><span aria-hidden="true">◉</span> Puedes usar la aplicación con teclado, lector de pantalla o controles de voz.</div>
-    </section>
-
-    <section class="tools-panel" aria-labelledby="tools-title">
-      <div><p class="eyebrow">AJUSTA TU EXPERIENCIA</p><h2 id="tools-title">Herramientas de accesibilidad</h2></div>
-      <div class="tools-grid">
-        <div class="tool"><label for="fontSize">Tamaño del texto</label><div class="inline-controls"><button type="button" id="fontDown" aria-label="Disminuir tamaño del texto">A−</button><button type="button" id="fontUp" aria-label="Aumentar tamaño del texto">A+</button></div></div>
-        <div class="tool"><span>Contraste</span><button type="button" id="contrastToggle" aria-pressed="false">Activar alto contraste</button></div>
-        <div class="tool"><span>Lectura en voz alta</span><button type="button" id="voiceToggle" aria-pressed="false">Activar lectura</button></div>
-      </div>
-      <p id="accessStatus" class="sr-only" role="status" aria-live="polite"></p>
-    </section>
-
-    <section id="learning" class="section" aria-labelledby="learning-title">
-      <div class="section-heading"><div><p class="eyebrow">APRENDE A TU RITMO</p><h2 id="learning-title">¿Qué quieres aprender hoy?</h2></div><p>Elige un tema. Cada clase está dividida en instrucciones sencillas y prácticas.</p></div>
-      <div class="search-wrap"><label for="searchLessons">Buscar una clase</label><input id="searchLessons" type="search" placeholder="Ej.: WhatsApp, cocinar, lavar ropa…" autocomplete="off"></div>
-      <div id="lessonGrid" class="lesson-grid" aria-live="polite"></div>
-      <div id="lessonDetail" class="lesson-detail" hidden tabindex="-1" aria-labelledby="lessonTitle"></div>
-    </section>
-
-    <section id="new-vision" class="new-vision" aria-labelledby="new-vision-title">
-      <div class="new-vision-icon" aria-hidden="true">♡</div>
-      <div><p class="eyebrow">UN ESPACIO PARA EMPEZAR DE NUEVO</p><h2 id="new-vision-title">¿Perdiste la vista recientemente?</h2>
-        <p>Es normal sentir incertidumbre, tristeza, enojo o muchas preguntas. No tienes que resolverlo todo hoy. Aquí encontrarás orientación inicial, habilidades para recuperar confianza y sugerencias para pedir apoyo.</p>
-        <a class="button button-primary" href="#new-vision-guide">Abrir guía de adaptación</a>
-      </div>
-    </section>
-    <section id="new-vision-guide" class="section guide" aria-labelledby="guide-title">
-      <p class="eyebrow">PRIMEROS PASOS</p><h2 id="guide-title">Avanza poco a poco, a tu manera</h2>
-      <ol>
-        <li><strong>Busca acompañamiento.</strong> Habla con un profesional de salud visual y pregunta por servicios de rehabilitación para personas ciegas o con baja visión.</li>
-        <li><strong>Cuida cómo te sientes.</strong> Comparte tus emociones con alguien de confianza. Un psicólogo con experiencia en pérdida de visión puede ayudarte.</li>
-        <li><strong>Aprende una habilidad a la vez.</strong> Puedes comenzar con el teléfono, organización del hogar, Braille u orientación y movilidad.</li>
-        <li><strong>Adapta tu entorno.</strong> Mantén los objetos importantes en lugares constantes y pide apoyo para identificar riesgos mientras aprendes.</li>
-        <li><strong>Reconoce tus avances.</strong> Practicar unos minutos cada día también cuenta.</li>
-      </ol>
-      <p class="safety-note"><strong>Importante:</strong> si la pérdida de visión es repentina o viene acompañada de dolor ocular, destellos, muchas manchas nuevas o una sombra como cortina, busca atención médica urgente.</p>
-    </section>
-  </main>
-
-  <footer><strong>Aprende Sin Ver</strong><p>Aprender no tiene límites. La seguridad, la práctica y el acompañamiento importan.</p><small>Versión inicial educativa · 2026</small></footer>
-  <script src="app.js" defer></script>
-</body>
-</html>
+<a class="skip-link" href="#main">Saltar al contenido principal</a>
+<header class="site-header"><a class="brand" href="#" aria-label="Aprende Sin Ver, inicio"><span class="brand-mark" aria-hidden="true">✦</span><span><strong>Aprende Sin Ver</strong><small>Escuela de autonomía</small></span></a>
+<nav class="header-actions" aria-label="Acciones principales"><label class="language-label" for="languageSelect">Idioma</label><select id="languageSelect" aria-label="Seleccionar idioma"><option value="es">Español</option><option value="en">English</option><option value="pt">Português</option></select><button id="tutorialButton" class="button button-light">▶ Tutorial</button><button id="accountButton" class="button button-outline">Iniciar sesión</button></nav></header>
+<main id="main">
+<section id="welcome" class="hero"><p class="eyebrow" data-i18n="eyebrow">APRENDER · PRACTICAR · GANAR INDEPENDENCIA</p><h1 data-i18n="heroTitle">Tu independencia también se aprende.</h1><p class="hero-copy" data-i18n="heroCopy">Clases claras, paso a paso y accesibles para personas ciegas, con baja visión y quienes están aprendiendo a vivir con una nueva pérdida de visión.</p><div class="hero-actions"><a class="button button-primary" href="#learning" data-i18n="explore">Explorar las clases</a><a class="button button-ghost" href="#new-vision" data-i18n="newVision">Estoy perdiendo o perdí la vista</a></div><div class="hero-note" data-i18n="heroNote">Puedes usar la aplicación con teclado, lector de pantalla o controles de voz.</div></section>
+<section class="tools-panel" aria-labelledby="tools-title"><div><p class="eyebrow" data-i18n="adjust">AJUSTA TU EXPERIENCIA</p><h2 id="tools-title" data-i18n="accessTools">Herramientas de accesibilidad</h2></div><div class="tools-grid"><div class="tool"><span data-i18n="textSize">Tamaño del texto</span><div class="inline-controls"><button id="fontDown" aria-label="Disminuir tamaño del texto">A−</button><button id="fontUp" aria-label="Aumentar tamaño del texto">A+</button></div></div><div class="tool"><span data-i18n="contrast">Contraste</span><button id="contrastToggle" aria-pressed="false" data-i18n="highContrast">Activar alto contraste</button></div><div class="tool"><span data-i18n="readAloud">Lectura en voz alta</span><button id="readPage" data-i18n="listenPage">Escuchar página</button><button id="stopSpeech" data-i18n="stopVoice">Detener voz</button></div></div><p id="accessStatus" class="sr-only" role="status" aria-live="polite"></p></section>
+<section id="learning" class="section"><div class="section-heading"><div><p class="eyebrow" data-i18n="learnAt">APRENDE A TU RITMO</p><h2 data-i18n="whatLearn">¿Qué quieres aprender hoy?</h2></div><p data-i18n="lessonIntro">Elige un tema. Cada clase está dividida en instrucciones sencillas y prácticas.</p></div><div class="search-wrap"><label for="searchLessons" data-i18n="searchLabel">Buscar una clase</label><input id="searchLessons" type="search" placeholder="Ej.: WhatsApp, cocinar, lavar ropa…" autocomplete="off"></div><div id="lessonGrid" class="lesson-grid" aria-live="polite"></div><div id="lessonDetail" class="lesson-detail" hidden tabindex="-1" aria-labelledby="lessonTitle"></div></section>
+<section id="new-vision" class="new-vision"><div class="new-vision-icon" aria-hidden="true">♡</div><div><p class="eyebrow" data-i18n="startAgain">UN ESPACIO PARA EMPEZAR DE NUEVO</p><h2 data-i18n="lostSight">¿Perdiste la vista recientemente?</h2><p data-i18n="lostCopy">Es normal sentir incertidumbre, tristeza, enojo o muchas preguntas. No tienes que resolverlo todo hoy.</p><a class="button button-primary" href="#new-vision-guide" data-i18n="openGuide">Abrir guía de adaptación</a></div></section>
+<section id="new-vision-guide" class="section guide"><p class="eyebrow" data-i18n="firstSteps">PRIMEROS PASOS</p><h2 data-i18n="goSlow">Avanza poco a poco, a tu manera</h2><ol><li><strong>Busca acompañamiento.</strong> Habla con un profesional de salud visual y pregunta por servicios de rehabilitación.</li><li><strong>Cuida cómo te sientes.</strong> Comparte tus emociones con alguien de confianza.</li><li><strong>Aprende una habilidad a la vez.</strong> Comienza con el teléfono, organización del hogar, Braille u orientación y movilidad.</li><li><strong>Adapta tu entorno.</strong> Mantén los objetos importantes en lugares constantes y pide apoyo para identificar riesgos.</li><li><strong>Reconoce tus avances.</strong> Practicar unos minutos cada día también cuenta.</li></ol><p class="safety-note"><strong>Importante:</strong> si la pérdida de visión es repentina o viene acompañada de dolor ocular, destellos, muchas manchas nuevas o una sombra como cortina, busca atención médica urgente.</p></section>
+<section id="account" class="section account-section" hidden aria-labelledby="accountTitle"><div class="account-card"><button id="closeAccount" class="close-button" aria-label="Cerrar">×</button><p class="eyebrow">APRENDE SIN VER</p><h2 id="accountTitle">Tu cuenta</h2><p id="authMessage" role="status" aria-live="polite">Inicia sesión para guardar tu progreso en este dispositivo y sincronizarlo cuando la cuenta esté configurada.</p><div id="signedOut"><button id="googleLogin" class="provider-button">G  Continuar con Google</button><button id="appleLogin" class="provider-button">  Continuar con Apple</button><div class="or-divider">o con tu correo electrónico</div><label for="emailInput">Tu correo (puede ser Gmail)</label><input id="emailInput" type="email" autocomplete="email" placeholder="tunombre@gmail.com"><button id="sendCode" class="button button-primary full-width">Enviarme un código</button><div id="codeArea" hidden><label for="emailCode">Código de 6 dígitos que recibiste por correo</label><input id="emailCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456"><button id="verifyCode" class="button button-primary full-width">Verificar código</button></div></div><div id="signedIn" hidden><p id="userEmail"></p><button id="signOut" class="button button-outline-dark">Cerrar sesión</button></div><p class="fine-print">Nunca te pediremos tu contraseña de Google o Apple. El código se envía al correo que escribas. La autenticación requiere configurar el servicio seguro de la aplicación.</p></div></section>
+<section id="tutorial" class="section tutorial-section" hidden aria-labelledby="tutorialTitle"><div class="tutorial-card"><button id="closeTutorial" class="close-button" aria-label="Cerrar">×</button><p class="eyebrow">TUTORIAL PASO A PASO</p><h2 id="tutorialTitle">Conoce Aprende Sin Ver</h2><p id="tutorialProgress" aria-live="polite">Paso 1 de 6</p><div id="tutorialContent" tabindex="-1"></div><div class="tutorial-actions"><button id="tutorialBack" class="button button-outline-dark">Anterior</button><button id="tutorialNext" class="button button-primary">Siguiente</button><button id="tutorialListen" class="button button-outline-dark">Escuchar este paso</button></div></div></section>
+</main><footer><strong>Aprende Sin Ver</strong><p data-i18n="footerCopy">Aprender no tiene límites. La seguridad, la práctica y el acompañamiento importan.</p><small>Versión educativa en desarrollo</small></footer>
+<script src="app.js" defer></script>
+</body></html>
