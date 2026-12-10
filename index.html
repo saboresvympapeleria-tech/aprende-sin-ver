@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="Aprende Sin Ver: escuela accesible de autonomía e independencia para personas ciegas y con baja visión.">
+  <title>Aprende Sin Ver | Escuela de autonomía</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+  <header class="site-header">
+    <div class="brand" aria-label="Aprende Sin Ver, inicio">
+      <div class="brand-mark" aria-hidden="true">✦</div>
+      <div><strong>Aprende Sin Ver</strong><span>Escuela de autonomía</span></div>
+    </div>
+    <div class="header-actions">
+      <button id="readPage" class="button button-light" type="button">▶ Escuchar página</button>
+      <button id="stopSpeech" class="button button-outline" type="button">■ Detener voz</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="welcome-title">
+      <p class="eyebrow">APRENDER · PRACTICAR · GANAR INDEPENDENCIA</p>
+      <h1 id="welcome-title">Tu independencia también se aprende.</h1>
+      <p class="hero-copy">Clases claras, paso a paso y accesibles para personas ciegas, con baja visión y quienes están aprendiendo a vivir con una nueva pérdida de visión.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#learning">Explorar las clases</a>
+        <a class="button button-ghost" href="#new-vision">Estoy perdiendo o perdí la vista</a>
+      </div>
+      <div class="hero-note"><span aria-hidden="true">◉</span> Puedes usar la aplicación con teclado, lector de pantalla o controles de voz.</div>
+    </section>
+
+    <section class="tools-panel" aria-labelledby="tools-title">
+      <div><p class="eyebrow">AJUSTA TU EXPERIENCIA</p><h2 id="tools-title">Herramientas de accesibilidad</h2></div>
+      <div class="tools-grid">
+        <div class="tool"><label for="fontSize">Tamaño del texto</label><div class="inline-controls"><button type="button" id="fontDown" aria-label="Disminuir tamaño del texto">A−</button><button type="button" id="fontUp" aria-label="Aumentar tamaño del texto">A+</button></div></div>
+        <div class="tool"><span>Contraste</span><button type="button" id="contrastToggle" aria-pressed="false">Activar alto contraste</button></div>
+        <div class="tool"><span>Lectura en voz alta</span><button type="button" id="voiceToggle" aria-pressed="false">Activar lectura</button></div>
+      </div>
+      <p id="accessStatus" class="sr-only" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="learning" class="section" aria-labelledby="learning-title">
+      <div class="section-heading"><div><p class="eyebrow">APRENDE A TU RITMO</p><h2 id="learning-title">¿Qué quieres aprender hoy?</h2></div><p>Elige un tema. Cada clase está dividida en instrucciones sencillas y prácticas.</p></div>
+      <div class="search-wrap"><label for="searchLessons">Buscar una clase</label><input id="searchLessons" type="search" placeholder="Ej.: WhatsApp, cocinar, lavar ropa…" autocomplete="off"></div>
+      <div id="lessonGrid" class="lesson-grid" aria-live="polite"></div>
+      <div id="lessonDetail" class="lesson-detail" hidden tabindex="-1" aria-labelledby="lessonTitle"></div>
+    </section>
+
+    <section id="new-vision" class="new-vision" aria-labelledby="new-vision-title">
+      <div class="new-vision-icon" aria-hidden="true">♡</div>
+      <div><p class="eyebrow">UN ESPACIO PARA EMPEZAR DE NUEVO</p><h2 id="new-vision-title">¿Perdiste la vista recientemente?</h2>
+        <p>Es normal sentir incertidumbre, tristeza, enojo o muchas preguntas. No tienes que resolverlo todo hoy. Aquí encontrarás orientación inicial, habilidades para recuperar confianza y sugerencias para pedir apoyo.</p>
+        <a class="button button-primary" href="#new-vision-guide">Abrir guía de adaptación</a>
+      </div>
+    </section>
+    <section id="new-vision-guide" class="section guide" aria-labelledby="guide-title">
+      <p class="eyebrow">PRIMEROS PASOS</p><h2 id="guide-title">Avanza poco a poco, a tu manera</h2>
+      <ol>
+        <li><strong>Busca acompañamiento.</strong> Habla con un profesional de salud visual y pregunta por servicios de rehabilitación para personas ciegas o con baja visión.</li>
+        <li><strong>Cuida cómo te sientes.</strong> Comparte tus emociones con alguien de confianza. Un psicólogo con experiencia en pérdida de visión puede ayudarte.</li>
+        <li><strong>Aprende una habilidad a la vez.</strong> Puedes comenzar con el teléfono, organización del hogar, Braille u orientación y movilidad.</li>
+        <li><strong>Adapta tu entorno.</strong> Mantén los objetos importantes en lugares constantes y pide apoyo para identificar riesgos mientras aprendes.</li>
+        <li><strong>Reconoce tus avances.</strong> Practicar unos minutos cada día también cuenta.</li>
+      </ol>
+      <p class="safety-note"><strong>Importante:</strong> si la pérdida de visión es repentina o viene acompañada de dolor ocular, destellos, muchas manchas nuevas o una sombra como cortina, busca atención médica urgente.</p>
+    </section>
+  </main>
+
+  <footer><strong>Aprende Sin Ver</strong><p>Aprender no tiene límites. La seguridad, la práctica y el acompañamiento importan.</p><small>Versión inicial educativa · 2026</small></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
